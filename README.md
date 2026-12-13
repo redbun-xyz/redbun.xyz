@@ -1,6 +1,6 @@
 # redbun.xyz
 
-The public Redbun website, served by GitHub Pages at https://redbun.xyz.
+The public redbun website, served by GitHub Pages at https://redbun.xyz.
 
 | Path | What |
 |---|---|

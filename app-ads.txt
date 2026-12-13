@@ -1,4 +1,5 @@
-# app-ads.txt for redbun.xyz: authorised sellers of ads in Redbun apps.
+# app-ads.txt for redbun.xyz: authorised sellers of ads in redbun apps.
 # Replace the line below with the exact snippet from AdMob
 # (Apps > app-ads.txt > How to set up app-ads.txt), then uncomment it.
 # google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-1417887028089929, DIRECT, f08c47fec0942fa0
